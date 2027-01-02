@@ -20,7 +20,9 @@ Google's on-device translation library (ML Kit) also sends Google diagnostic and
 The voice comes from your device's text-to-speech engine.
 
 - **Android:** by default Google's Speech Services. If you choose one of its online voices, that engine may send the text being read to its provider to produce speech, under that provider's own privacy policy. Offline voices work entirely on your device.
-- **iOS:** the voices built into iOS, which work on your device. If you choose to download the Kokoro voices (Settings, Speech), their files come from Hugging Face; the download contains nothing about you or your books, though like any download, the server sees your device's internet address. They then work on your device too: what is read aloud never leaves it.
+- **iOS:** the voices built into iOS, which work on your device.
+
+On both, if you choose to download the Kokoro voices (Settings, Speech), their files come from Hugging Face; the download contains nothing about you or your books, though like any download, the server sees your device's internet address. They then work on your device too: what is read aloud never leaves it.
 
 ## Purchases
 Premium (a subscription or a lifetime purchase) is bought through Google Play on Android and through the App Store on iOS, where subscriptions are also managed and cancelled. The app never sees your payment details; it only asks the store whether Premium is owned. The store's own privacy policy applies.
